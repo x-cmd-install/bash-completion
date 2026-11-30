@@ -26,13 +26,13 @@ Total: **42,160** lines of code across **1360** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.6 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.18.0` (2026-07-05)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 3,551 · **Forks**: 430 · **Open issues**: 520 · **Contributors**: 187
+- **Stars**: 3,552 · **Forks**: 430 · **Open issues**: 520 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 975 · **Open PRs**: 88 · **Closed issues**: 361 · **Open issues**: 159 · **Commits**: 7565
+- **Releases**: 17 · **Merged PRs**: 976 · **Open PRs**: 90 · **Closed issues**: 361 · **Open issues**: 159 · **Commits**: 7566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 10 | 15 | 1 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 16 | 20 | 1 | 1 | 0 |
-| 90d | 2026-08-31 | 0 | 23 | 26 | 1 | 2 | 0 |
-| last180d | 2026-06-02 | 1 | 98 | 29 | 6 | 7 | 0 |
-| 360d | 2025-12-04 | 1 | 189 | 34 | 17 | 12 | 0 |
-| last720d | 2024-12-09 | 3 | 351 | 41 | 40 | 22 | 735 |
+| 30d | 2026-10-31 | 0 | 10 | 18 | 1 | 1 | 12 |
+| last60d | 2026-10-01 | 0 | 16 | 21 | 1 | 1 | 22 |
+| 90d | 2026-09-01 | 0 | 24 | 28 | 1 | 2 | 30 |
+| last180d | 2026-06-03 | 1 | 99 | 31 | 6 | 7 | 154 |
+| 360d | 2025-12-05 | 1 | 190 | 36 | 17 | 12 | 296 |
+| last720d | 2024-12-10 | 3 | 351 | 43 | 40 | 22 | 736 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:16:12Z._
