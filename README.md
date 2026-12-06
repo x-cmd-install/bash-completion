@@ -14,25 +14,25 @@ x install bash-completion
 
 ## Code insight
 
-Total: **42,171** lines of code across **1360** files in the top 5 languages.
+Total: **42,183** lines of code across **1360** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bash | 25,901 | 2,436 | 3,173 | 552 |
-| Python | 12,818 | 286 | 3,333 | 775 |
-| Automake | 2,494 | 10 | 43 | 12 |
+| Python | 12,828 | 286 | 3,334 | 775 |
+| Automake | 2,496 | 10 | 43 | 12 |
 | Sh | 591 | 49 | 81 | 15 |
 | Dockerfile | 129 | 2 | 20 | 6 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.3 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (4/10) — SAST tool is not run on all commits -- score normalized to 4
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -41,34 +41,53 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.18.0` (2026-07-05)
-- **Last commit**: 2026-12-03
+- **Latest**: `2.19.0` (2026-12-05)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 3,560 · **Forks**: 430 · **Open issues**: 520 · **Contributors**: 188
+- **Stars**: 3,562 · **Forks**: 430 · **Open issues**: 520 · **Contributors**: 189
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 982 · **Open PRs**: 89 · **Closed issues**: 361 · **Open issues**: 159 · **Commits**: 7572
+- **Releases**: 18 · **Merged PRs**: 992 · **Open PRs**: 80 · **Closed issues**: 362 · **Open issues**: 158 · **Commits**: 7582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 12 | 17 | 1 | 1 | 18 |
-| last60d | 2026-10-06 | 0 | 21 | 21 | 1 | 1 | 28 |
-| 90d | 2026-09-06 | 0 | 28 | 26 | 1 | 2 | 36 |
-| last180d | 2026-06-08 | 1 | 105 | 30 | 6 | 7 | 160 |
-| 360d | 2025-12-10 | 1 | 196 | 35 | 16 | 12 | 302 |
-| last720d | 2024-12-15 | 3 | 357 | 42 | 40 | 22 | 742 |
+| 30d | 2026-11-06 | 1 | 16 | 14 | 1 | 1 | 0 |
+| last60d | 2026-10-07 | 1 | 27 | 16 | 1 | 1 | 0 |
+| 90d | 2026-09-07 | 1 | 34 | 21 | 1 | 2 | 0 |
+| last180d | 2026-06-09 | 2 | 114 | 21 | 6 | 7 | 0 |
+| 360d | 2025-12-11 | 2 | 205 | 26 | 16 | 12 | 0 |
+| last720d | 2024-12-16 | 4 | 365 | 33 | 41 | 21 | 752 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [bash-completion-2.18.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.18.0/bash-completion-2.18.0.tar.xz) | 480.5 KiB | `other` |
+| [bash-completion-2.19.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.19.0/bash-completion-2.19.0.tar.xz) | 483.9 KiB | `other` |
+
+## Distribution status
+
+Reported by **196** distros on [repology.org](https://repology.org/project/bash-completion). **5** are ✅ on the latest upstream release, **172** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.16.0` | ⚠️ outdated |
+| Debian 14 | `2.16.0` | ⚠️ outdated |
+| Debian 13 | `2.16.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.11` | ⚠️ outdated |
+| Arch | `2.18.0` | ⚠️ outdated |
+| Homebrew | `1.3` | 🪦 legacy |
+| Fedora rawhide | `2.18` | ⚠️ outdated |
+| Nix unstable | `2.18.0` | ⚠️ outdated |
+| Void | `2.16.0` | ⚠️ outdated |
+| Alpine edge | `2.18.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.18.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -79,4 +98,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:13:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:06:30Z._
