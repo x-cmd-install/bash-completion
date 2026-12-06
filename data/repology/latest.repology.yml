@@ -1,3 +1,14 @@
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: "2.11"
+  origversion: 1:2.11-6+apertis1
+  status: outdated
+  maintainers:
+    - gabriel@debian.org
 - repo: adelie_current
   subrepo: user
   srcname: bash-completion
@@ -29,7 +40,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash
   licenses:
     - GPL-2.0-or-later
@@ -38,7 +49,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for Bash
   licenses:
     - GPLv2+
@@ -74,32 +85,6 @@
     - GPLv2+
   categories:
     - Unspecified
-- repo: alpine_3_17
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: "2.11"
-  origversion: 2.11-r4
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 2.11-r4
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_18
   subrepo: main
   srcname: bash-completion
@@ -126,303 +111,373 @@
     - ramage.lucas@protonmail.com
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 2.11-r6
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: "2.11"
-  origversion: 2.11-r6
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: "2.11"
-  origversion: 2.11-r6
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.14.0
-  origversion: 2.14.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - ramage.lucas@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.16.0
-  origversion: 2.16.0-r0
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.17.0
-  origversion: 2.17.0-r1
-  status: outdated
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2.18.0-r0
-  status: newest
-  summary: Command-line tab-completion for bash
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-dev
-  visiblename: bash-completion-dev
-  version: 2.18.0
-  origversion: 2.18.0-r0
-  status: newest
-  summary: Command-line tab-completion for bash (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: bash-completion
-  binname: bash-completion-doc
-  visiblename: bash-completion-doc
-  version: 2.18.0
-  origversion: 2.18.0-r0
-  status: newest
-  summary: Command-line tab-completion for bash (documentation)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
+- repo: apertis_v2025
+  subrepo: v2025/development
   srcname: bash-completion
   binnames:
     - bash-completion
   visiblename: bash-completion
   version: "2.11"
-  origversion: 1:2.11-ok1
+  origversion: 1:2.11-6+apertis1
   status: outdated
   maintainers:
-    - packaging@lists.openkylin.top
+    - gabriel@debian.org
+- repo: alpine_3_19
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: "2.11"
+  origversion: 2.11-r6
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: "2.11"
+  origversion: 2.11-r6
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: "2.11"
+  origversion: 2.11-r6
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.14.0
+  origversion: 2.14.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.14.0
+  origversion: 2.14.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.14.0
+  origversion: 2.14.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - ramage.lucas@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: 2.16.0
+  origversion: 1:2.16.0-8
+  status: outdated
+  maintainers:
+    - gabriel@debian.org
   categories:
     - shells
+- repo: alpine_3_22
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: distri
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: "2.10"
+  origversion: 2.10-5
+  status: outdated
+- repo: alpine_3_23
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.17.0
+  origversion: 2.17.0-r1
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: parrot
+  subrepo: parrot/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: 2.16.0
+  origversion: 1:2.16.0-7
+  status: outdated
+  maintainers:
+    - gabriel@debian.org
+  categories:
+    - shells
+- repo: alpine_3_25
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-dev
+  visiblename: bash-completion-dev
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: bash-completion
+  binname: bash-completion-doc
+  visiblename: bash-completion-doc
+  version: 2.18.0
+  origversion: 2.18.0-r0
+  status: outdated
+  summary: Command-line tab-completion for bash (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-2.0-or-later
 - repo: alt_p11
   srcname: bash-completion
   binnames:
     - bash-completion
   visiblename: bash-completion
   version: 2.18.0
-  origversion: 1:2.18.0-alt1
-  status: newest
+  origversion: 1:2.18.0-alt2
+  status: outdated
   summary: bash-completion offers programmable completion for bash
   maintainers:
-    - rider@altlinux.org
+    - r4nc@altlinux.org
   licenses:
     - GPL-2.0-only
   categories:
@@ -433,11 +488,11 @@
     - bash-completion
   visiblename: bash-completion
   version: 2.18.0
-  origversion: 1:2.18.0-alt1
-  status: newest
+  origversion: 1:2.18.0-alt2
+  status: outdated
   summary: bash-completion offers programmable completion for bash
   maintainers:
-    - rider@altlinux.org
+    - r4nc@altlinux.org
   licenses:
     - GPL-2.0-only
   categories:
@@ -476,28 +531,15 @@
   status: outdated
   maintainers:
     - gabriel@debian.org
-- repo: apertis_v2024
-  subrepo: v2024/development
+- repo: pclinuxos
   srcname: bash-completion
-  binnames:
-    - bash-completion
   visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-6+apertis1
+  version: 2.16.0
+  origversion: 2.16.0-1pclos2025
   status: outdated
-  maintainers:
-    - gabriel@debian.org
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-6+apertis1
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
+  summary: Programmable completion for bash
+  categories:
+    - Shells
 - repo: apertis_v2026
   subrepo: v2026/development
   srcname: bash-completion
@@ -527,7 +569,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   licenses:
     - GPL-2.0-only
@@ -550,7 +592,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   licenses:
     - GPL-2.0-only
@@ -658,6 +700,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: ubi_8
+  subrepo: baseos
+  srcname: bash-completion
+  visiblename: bash-completion
+  version: "2.7"
+  origversion: 1:2.7-5.el8
+  status: outdated
+  summary: Programmable completion for Bash
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
 - repo: chimera
   subrepo: main
   srcname: bash-completion
@@ -665,7 +719,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-r0
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash
   licenses:
     - GPL-2.0-or-later
@@ -674,7 +728,7 @@
   visiblename: bash_completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash
   licenses:
     - GPL-2+
@@ -694,7 +748,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash
   maintainers:
     - jaeger@crux.ninja
@@ -704,7 +758,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Command options and arguments auto-completion under the Bash shell
   maintainers:
     - brian.inglis@cygwin
@@ -718,7 +772,7 @@
   visiblename: bash-completion-devel
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Command options and arguments auto-completion under the Bash shell
   maintainers:
     - brian.inglis@cygwin
@@ -737,19 +791,6 @@
   status: outdated
   maintainers:
     - gabriel@debian.org
-  categories:
-    - shells
-- repo: openkylin_2_0_bedrock
-  subrepo: nile.bedrock/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
   categories:
     - shells
 - repo: debian_12
@@ -841,26 +882,6 @@
     - gabriel@debian.org
   categories:
     - shells
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: 2.16.0
-  origversion: 1:2.16.0-8
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
-  categories:
-    - shells
-- repo: distri
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: "2.10"
-  origversion: 2.10-5
-  status: outdated
 - repo: eurolinux_8
   subrepo: baseos
   srcname: bash-completion
@@ -907,21 +928,21 @@
   visiblename: app-shells/bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable Completion for bash
   maintainers:
     - fallback-mnt-exherbo@repology
   categories:
     - app-shells
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: bash-completion
   binnames:
     - bash-completion
   visiblename: bash-completion
   version: "2.11"
-  origversion: 1:2.11-12.fc39
-  status: outdated
+  origversion: 1:2.11-14.fc40
+  status: legacy
   summary: Programmable completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -936,20 +957,6 @@
   version: "2.16"
   origversion: 1:2.16-1.fc40
   status: outdated
-  summary: Programmable completion for Bash
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-14.fc40
-  status: legacy
   summary: Programmable completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1030,6 +1037,17 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: nix_stable_24_05
+  srcname: bash-completion
+  visiblename: bash-completion
+  version: 2.13.0
+  origversion: null
+  status: outdated
+  summary: Programmable completion for the bash shell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
 - repo: fedora_45
   subrepo: release
   srcname: bash-completion
@@ -1039,7 +1057,7 @@
   visiblename: bash-completion
   version: "2.18"
   origversion: 1:2.18-1.fc45
-  status: newest
+  status: outdated
   summary: Programmable completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1054,7 +1072,7 @@
   visiblename: bash-completion
   version: "2.18"
   origversion: 1:2.18-1.fc45
-  status: newest
+  status: outdated
   summary: Programmable completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1066,7 +1084,7 @@
   visiblename: shells/bash-completion
   version: 2.18.0
   origversion: 2.18.0,2
-  status: newest
+  status: outdated
   summary: Programmable completion library for Bash
   maintainers:
     - sunpoet@freebsd.org
@@ -1086,19 +1104,6 @@
     - GPL-2+
   categories:
     - app-shells
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-2
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
-  categories:
-    - shells
 - repo: gentoo
   srcname: app-shells/bash-completion
   visiblename: app-shells/bash-completion
@@ -1132,7 +1137,7 @@
   visiblename: app-shells/bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable Completion for bash
   maintainers:
     - shell-tools@gentoo.org
@@ -1154,9 +1159,20 @@
   visiblename: app-shells/bash_completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   categories:
     - app-shells
+- repo: nix_stable_24_11
+  srcname: bash-completion
+  visiblename: bash-completion
+  version: 2.14.0
+  origversion: null
+  status: outdated
+  summary: Programmable completion for the bash shell
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - GPL-2.0-or-later
 - repo: homebrew
   srcname: bash-completion
   visiblename: bash-completion
@@ -1169,7 +1185,7 @@
   visiblename: bash-completion@2
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion for Bash 4.2+
 - repo: homebrew
   srcname: bash-completion@2
@@ -1198,7 +1214,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   maintainers:
     - demm@kaosx.us
@@ -1274,6 +1290,17 @@
     - GPL-2+
   categories:
     - app-shells
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: bash-completion
+  binname: bash-completion
+  visiblename: bash-completion
+  version: 2.18.0
+  origversion: 2.18.0-1
+  status: outdated
+  summary: Programmable completion for the bash shell
+  licenses:
+    - spdx:GPL-2.0-only
 - repo: liguros_stable
   srcname: app-shells/bash-completion
   visiblename: app-shells/bash-completion
@@ -1321,7 +1348,7 @@
   visiblename: app-shells/bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable Completion for bash
   maintainers:
     - shell-tools@gentoo.org
@@ -1350,7 +1377,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable bash completions
   maintainers:
     - raimue@macports
@@ -1381,7 +1408,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2:2.18.0-1.mga11
-  status: newest
+  status: outdated
   summary: Programmable completion for bash
   licenses:
     - GPL-2.0-or-later
@@ -1394,7 +1421,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   licenses:
     - GPL-2.0-only
@@ -1405,7 +1432,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   licenses:
     - GPL-2.0-only
@@ -1416,43 +1443,10 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   licenses:
     - GPL-2.0-only
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2.18.0-1
-  status: newest
-  summary: Programmable completion for the bash shell
-  licenses:
-    - spdx:GPL-2.0-only
-- repo: nix_stable_24_05
-  srcname: bash-completion
-  visiblename: bash-completion
-  version: 2.13.0
-  origversion: null
-  status: outdated
-  summary: Programmable completion for the bash shell
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
-  srcname: bash-completion
-  visiblename: bash-completion
-  version: 2.14.0
-  origversion: null
-  status: outdated
-  summary: Programmable completion for the bash shell
-  maintainers:
-    - philip.taron@gmail.com
-  licenses:
-    - GPL-2.0-or-later
 - repo: nix_stable_25_05
   srcname: bash-completion
   visiblename: bash-completion
@@ -1486,12 +1480,23 @@
     - philip.taron@gmail.com
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: bash-completion
+  visiblename: bash-completion
+  version: 2.18.0
+  origversion: null
+  status: outdated
+  summary: Programmable completion for the bash shell
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_unstable
   srcname: bash-completion
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion for the bash shell
   maintainers:
     - philip.taron@gmail.com
@@ -1525,20 +1530,6 @@
   visiblename: bash-completion
   version: "2.10"
   origversion: 1:2.10-1.oe2003sp4
-  status: outdated
-  summary: Completion for bash command
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-    - bash-completion-help
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-3.oe2203sp1
   status: outdated
   summary: Completion for bash command
   licenses:
@@ -1601,6 +1592,19 @@
     - GPLv2+
   categories:
     - Unspecified
+- repo: pardus_21
+  subrepo: main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: "2.11"
+  origversion: 1:2.11-2
+  status: outdated
+  maintainers:
+    - gabriel@debian.org
+  categories:
+    - shells
 - repo: openeuler_24_09
   srcname: bash-completion
   binnames:
@@ -1647,7 +1651,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash
   categories:
     - System/Shells
@@ -1672,6 +1676,32 @@
   visiblename: bash-completion
   version: "2.11"
   origversion: 1:2.11-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - shells
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: "2.11"
+  origversion: 1:2.11-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - shells
+- repo: openkylin_2_0_bedrock
+  subrepo: nile.bedrock/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: "2.11"
+  origversion: 1:2.11-ok2
   status: outdated
   maintainers:
     - packaging@lists.openkylin.top
@@ -1712,6 +1742,23 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 1:2.18.0-1mamba
+  status: legacy
+  summary: Programmable completion for bash
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - GPL
+  categories:
+    - Applications/Shells
+- repo: openmamba
+  subrepo: devel-makedist
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+    - bash-completion-devel
+  visiblename: bash-completion
+  version: 2.19.0
+  origversion: 1:2.19.0-1mamba
   status: newest
   summary: Programmable completion for bash
   maintainers:
@@ -1737,6 +1784,19 @@
     - GPLv2
   categories:
     - Shells
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: 2.16.0
+  origversion: 1:2.16.0-7
+  status: outdated
+  maintainers:
+    - gabriel@debian.org
+  categories:
+    - shells
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: bash-completion
@@ -1746,7 +1806,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2:2.18.0-1
-  status: newest
+  status: outdated
   summary: Programmable completion for bash
   maintainers:
     - angrypenguinpoland@gmail.com
@@ -1761,12 +1821,12 @@
     - bash-completion
     - bash-completion-devel
   visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2:2.18.0-1
+  version: 2.19.0
+  origversion: 2:2.19.0-1
   status: newest
   summary: Programmable completion for bash
   maintainers:
-    - angrypenguinpoland@gmail.com
+    - bero@lindev.ch
   licenses:
     - GPLv2
   categories:
@@ -1828,7 +1888,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-2.1
-  status: newest
+  status: outdated
   summary: Programmable Completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1842,7 +1902,7 @@
   visiblename: bash-completion-doc
   version: 2.18.0
   origversion: 2.18.0-2.1
-  status: newest
+  status: outdated
   summary: The Documentation of Programmable Completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1883,7 +1943,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: 2.18.0-203.1
-  status: newest
+  status: outdated
   summary: Programmable Completion for Bash
   licenses:
     - GPL-2.0-or-later
@@ -1896,71 +1956,12 @@
   visiblename: bash-completion-doc
   version: 2.18.0
   origversion: 2.18.0-203.1
-  status: newest
+  status: outdated
   summary: The Documentation of Programmable Completion for Bash
   licenses:
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: bash-completion
-  binname: bash-completion
-  visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2.18.0-1
-  status: newest
-  summary: Programmable completion for the bash shell
-  licenses:
-    - GPL-2.0-only
-- repo: pardus_21
-  subrepo: main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.11"
-  origversion: 1:2.11-2
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
-  categories:
-    - shells
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: 2.16.0
-  origversion: 1:2.16.0-7
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
-  categories:
-    - shells
-- repo: parrot
-  subrepo: parrot/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: 2.16.0
-  origversion: 1:2.16.0-7
-  status: outdated
-  maintainers:
-    - gabriel@debian.org
-  categories:
-    - shells
-- repo: pclinuxos
-  srcname: bash-completion
-  visiblename: bash-completion
-  version: 2.16.0
-  origversion: 2.16.0-1pclos2025
-  status: outdated
-  summary: Programmable completion for bash
-  categories:
-    - Shells
 - repo: pisi_main
   subrepo: main
   srcname: util/shell/bash-completion
@@ -1993,7 +1994,7 @@
   visiblename: shells/bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion specifications for bash
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -2005,7 +2006,7 @@
   visiblename: shells/bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion specifications for bash
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -2017,17 +2018,17 @@
   version: "2.11"
   origversion: 2.11-3
   status: outdated
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: bash-completion
   binnames:
     - bash-completion
   visiblename: bash-completion
-  version: "2.8"
-  origversion: 1:2.8-6
+  version: "2.11"
+  origversion: 1:2.11-2
   status: outdated
   maintainers:
-    - gabriel@inconstante.eti.br
+    - gabriel@debian.org
   categories:
     - shells
 - repo: pureos_landing
@@ -2088,7 +2089,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion library for Bash
   maintainers:
     - kraileth@elderlinux.org
@@ -2163,7 +2164,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion functions for bash.
   maintainers:
     - uglyside@yandex.ru
@@ -2184,7 +2185,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slackware64_15_0
@@ -2202,7 +2203,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slackwarearm_15_0
@@ -2220,7 +2221,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable Completion for Bash
   maintainers:
     - clint@eschberger.info
@@ -2228,26 +2229,13 @@
     - GPL-2.0-or-later
   categories:
     - system.base
-- repo: ubuntu_20_04
-  subrepo: focal/main
-  srcname: bash-completion
-  binnames:
-    - bash-completion
-  visiblename: bash-completion
-  version: "2.10"
-  origversion: 1:2.10-1ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - shells
 - repo: solus
   srcname: bash-completion
   binname: bash-completion-devel
   visiblename: bash-completion-devel
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Development files for bash-completion
   maintainers:
     - clint@eschberger.info
@@ -2279,8 +2267,8 @@
   subrepo: main
   srcname: bash-completion
   visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2.18.0-1
+  version: 2.19.0
+  origversion: 2.19.0-1
   status: newest
   summary: Programmable completion for the bash shell
   maintainers:
@@ -2290,7 +2278,7 @@
   visiblename: bash-completion
   version: 2.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Programmable completion for bash
   maintainers:
     - rene@exactco.de
@@ -2302,24 +2290,12 @@
   srcname: bash-completion
   binname: bash-completion
   visiblename: bash-completion
-  version: 2.18.0
+  version: 2.19.0
   origversion: null
   status: newest
   summary: Programmable completion for the bash shell
   maintainers:
     - tom@termux.dev
-- repo: ubi_8
-  subrepo: baseos
-  srcname: bash-completion
-  visiblename: bash-completion
-  version: "2.7"
-  origversion: 1:2.7-5.el8
-  status: outdated
-  summary: Programmable completion for Bash
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: ubuntu_14_04
   subrepo: trusty/main
   srcname: bash-completion
@@ -2384,6 +2360,19 @@
   visiblename: bash-completion
   version: "2.8"
   origversion: 1:2.8-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - shells
+- repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: bash-completion
+  binnames:
+    - bash-completion
+  visiblename: bash-completion
+  version: "2.10"
+  origversion: 1:2.10-1ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2497,8 +2486,8 @@
   subrepo: extra
   srcname: bash-completion
   visiblename: bash-completion
-  version: 2.18.0
-  origversion: 2.18.0-1
+  version: 2.19.0
+  origversion: 2.19.0-1
   status: newest
   summary: Programmable completion for the bash shell
   maintainers:
