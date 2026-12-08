@@ -47,7 +47,7 @@ x install bash-completion
 
 ## 流行度
 
-- **Star**: 3,562 · **Fork**: 430 · **开放 issue**: 520 · **贡献者**: 189
+- **Star**: 3,563 · **Fork**: 431 · **开放 issue**: 520 · **贡献者**: 189
 
 ## 累计统计
 
@@ -57,37 +57,18 @@ x install bash-completion
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 16 | 14 | 1 | 1 | 0 |
-| last60d | 2026-10-07 | 1 | 27 | 16 | 1 | 1 | 0 |
-| 90d | 2026-09-07 | 1 | 34 | 21 | 1 | 2 | 0 |
-| last180d | 2026-06-09 | 2 | 114 | 21 | 6 | 7 | 0 |
-| 360d | 2025-12-11 | 2 | 205 | 26 | 16 | 12 | 0 |
-| last720d | 2024-12-16 | 4 | 365 | 33 | 41 | 21 | 752 |
+| 30d | 2026-11-08 | 1 | 16 | 15 | 1 | 1 | 26 |
+| last60d | 2026-10-09 | 1 | 27 | 18 | 1 | 1 | 37 |
+| 90d | 2026-09-09 | 1 | 34 | 22 | 1 | 2 | 46 |
+| last180d | 2026-06-11 | 2 | 113 | 22 | 6 | 7 | 163 |
+| 360d | 2025-12-13 | 2 | 204 | 27 | 16 | 12 | 311 |
+| last720d | 2024-12-18 | 4 | 365 | 34 | 41 | 21 | 752 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [bash-completion-2.19.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.19.0/bash-completion-2.19.0.tar.xz) | 483.9 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bash-completion) 上共有 **196** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**172** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.16.0` | ⚠️ outdated |
-| Debian 14 | `2.16.0` | ⚠️ outdated |
-| Debian 13 | `2.16.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.11` | ⚠️ outdated |
-| Arch | `2.18.0` | ⚠️ outdated |
-| Homebrew | `1.3` | 🪦 legacy |
-| Fedora rawhide | `2.18` | ⚠️ outdated |
-| Nix unstable | `2.18.0` | ⚠️ outdated |
-| Void | `2.16.0` | ⚠️ outdated |
-| Alpine edge | `2.18.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.18.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -98,4 +79,4 @@ bash-completion 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:06:31Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:36:41Z._
