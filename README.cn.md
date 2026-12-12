@@ -31,8 +31,8 @@ x install bash-completion
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -57,12 +57,12 @@ x install bash-completion
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 14 | 13 | 0 | 1 | 26 |
-| last60d | 2026-10-12 | 1 | 27 | 19 | 1 | 1 | 37 |
-| 90d | 2026-09-12 | 1 | 34 | 23 | 1 | 2 | 46 |
-| last180d | 2026-06-14 | 2 | 112 | 23 | 6 | 7 | 163 |
-| 360d | 2025-12-16 | 2 | 202 | 28 | 15 | 12 | 311 |
-| last720d | 2024-12-21 | 4 | 364 | 35 | 41 | 21 | 691 |
+| 30d | 2026-11-12 | 1 | 13 | 12 | 0 | 1 | 26 |
+| last60d | 2026-10-13 | 1 | 27 | 19 | 1 | 1 | 37 |
+| 90d | 2026-09-13 | 1 | 34 | 22 | 1 | 2 | 46 |
+| last180d | 2026-06-15 | 2 | 112 | 23 | 6 | 7 | 163 |
+| 360d | 2025-12-17 | 2 | 202 | 28 | 15 | 12 | 311 |
+| last720d | 2024-12-22 | 4 | 364 | 35 | 41 | 21 | 691 |
 
 ## Release 资产
 
@@ -79,4 +79,4 @@ bash-completion 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:08:30Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:13:20Z._
