@@ -26,13 +26,13 @@ x install bash-completion
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.4 / 10**
+总评分: **7.5 / 10**
 
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install bash-completion
 
 ## 流行度
 
-- **Star**: 3,567 · **Fork**: 432 · **开放 issue**: 521 · **贡献者**: 189
+- **Star**: 3,568 · **Fork**: 433 · **开放 issue**: 521 · **贡献者**: 190
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 993 · **开放 PR**: 86 · **已关闭 issue**: 362 · **开放 issue**: 159 · **提交数**: 7583
+- **发布数**: 18 · **已合并 PR**: 994 · **开放 PR**: 86 · **已关闭 issue**: 363 · **开放 issue**: 158 · **提交数**: 7584
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 13 | 11 | 0 | 1 | 21 |
-| last60d | 2026-10-18 | 1 | 26 | 22 | 1 | 2 | 36 |
-| 90d | 2026-09-18 | 1 | 33 | 26 | 1 | 3 | 45 |
-| last180d | 2026-06-20 | 2 | 113 | 27 | 5 | 8 | 162 |
-| 360d | 2025-12-22 | 2 | 203 | 32 | 15 | 13 | 311 |
-| last720d | 2024-12-27 | 3 | 363 | 39 | 41 | 22 | 625 |
+| 30d | 2026-11-18 | 1 | 13 | 10 | 1 | 0 | 22 |
+| last60d | 2026-10-19 | 1 | 26 | 22 | 2 | 1 | 37 |
+| 90d | 2026-09-19 | 1 | 34 | 26 | 2 | 2 | 46 |
+| last180d | 2026-06-21 | 2 | 114 | 27 | 6 | 7 | 163 |
+| 360d | 2025-12-23 | 2 | 203 | 32 | 16 | 12 | 312 |
+| last720d | 2024-12-28 | 3 | 364 | 39 | 42 | 21 | 626 |
 
 ## Release 资产
 
@@ -79,4 +79,4 @@ bash-completion 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T06:47:55Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:55:47Z._
