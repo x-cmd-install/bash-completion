@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,569 · **Forks**: 433 · **Open issues**: 521 · **Contributors**: 190
+- **Stars**: 3,570 · **Forks**: 433 · **Open issues**: 521 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 994 · **Open PRs**: 87 · **Closed issues**: 363 · **Open issues**: 158 · **Commits**: 7584
+- **Releases**: 18 · **Merged PRs**: 994 · **Open PRs**: 77 · **Closed issues**: 363 · **Open issues**: 158 · **Commits**: 7584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 13 | 10 | 1 | 0 | 22 |
-| last60d | 2026-10-20 | 1 | 26 | 23 | 2 | 1 | 37 |
-| 90d | 2026-09-20 | 1 | 33 | 27 | 2 | 2 | 46 |
-| last180d | 2026-06-22 | 2 | 114 | 28 | 6 | 7 | 163 |
-| 360d | 2025-12-24 | 2 | 203 | 33 | 16 | 12 | 312 |
-| last720d | 2024-12-29 | 3 | 364 | 40 | 42 | 21 | 626 |
+| 30d | 2026-11-20 | 1 | 13 | 10 | 1 | 0 | 19 |
+| last60d | 2026-10-21 | 1 | 26 | 13 | 2 | 1 | 36 |
+| 90d | 2026-09-21 | 1 | 33 | 16 | 2 | 2 | 42 |
+| last180d | 2026-06-23 | 2 | 113 | 18 | 6 | 7 | 121 |
+| 360d | 2025-12-25 | 2 | 203 | 23 | 16 | 12 | 288 |
+| last720d | 2024-12-30 | 3 | 361 | 30 | 42 | 21 | 625 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:55Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:28Z._
