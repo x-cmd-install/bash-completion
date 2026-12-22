@@ -26,13 +26,13 @@ Total: **42,183** lines of code across **1360** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.5 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
-- **Security-Policy** (0/10) — security policy file not detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 
 ## Source
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.19.0` (2026-12-05)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-22
 - **Assets in release**: 1
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 994 · **Open PRs**: 77 · **Closed issues**: 363 · **Open issues**: 158 · **Commits**: 7584
+- **Releases**: 18 · **Merged PRs**: 995 · **Open PRs**: 77 · **Closed issues**: 363 · **Open issues**: 158 · **Commits**: 7585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 13 | 10 | 1 | 0 | 19 |
-| last60d | 2026-10-22 | 1 | 25 | 13 | 2 | 1 | 36 |
-| 90d | 2026-09-22 | 1 | 32 | 16 | 2 | 2 | 42 |
-| last180d | 2026-06-24 | 2 | 112 | 18 | 6 | 7 | 121 |
-| 360d | 2025-12-26 | 2 | 203 | 23 | 15 | 12 | 288 |
-| last720d | 2024-12-31 | 3 | 360 | 30 | 42 | 21 | 622 |
+| 30d | 2026-11-22 | 1 | 14 | 10 | 1 | 0 | 20 |
+| last60d | 2026-10-23 | 1 | 26 | 13 | 2 | 1 | 37 |
+| 90d | 2026-09-23 | 1 | 33 | 16 | 2 | 2 | 43 |
+| last180d | 2026-06-25 | 2 | 110 | 18 | 6 | 7 | 122 |
+| 360d | 2025-12-27 | 2 | 204 | 23 | 15 | 12 | 289 |
+| last720d | 2025-01-01 | 3 | 361 | 30 | 42 | 21 | 623 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:42Z._
