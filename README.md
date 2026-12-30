@@ -14,12 +14,12 @@ x install bash-completion
 
 ## Code insight
 
-Total: **42,183** lines of code across **1360** files in the top 5 languages.
+Total: **42,189** lines of code across **1360** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bash | 25,901 | 2,436 | 3,173 | 552 |
-| Python | 12,828 | 286 | 3,334 | 775 |
+| Python | 12,834 | 286 | 3,336 | 775 |
 | Automake | 2,496 | 10 | 43 | 12 |
 | Sh | 591 | 49 | 81 | 15 |
 | Dockerfile | 129 | 2 | 20 | 6 |
@@ -31,8 +31,8 @@ Overall score: **7.4 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.19.0` (2026-12-05)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-29
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 3,572 · **Forks**: 437 · **Open issues**: 523 · **Contributors**: 190
+- **Stars**: 3,572 · **Forks**: 437 · **Open issues**: 523 · **Contributors**: 191
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 995 · **Open PRs**: 81 · **Closed issues**: 364 · **Open issues**: 159 · **Commits**: 7585
+- **Releases**: 18 · **Merged PRs**: 998 · **Open PRs**: 79 · **Closed issues**: 365 · **Open issues**: 158 · **Commits**: 7590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 7 | 15 | 2 | 1 | 5 |
-| last60d | 2026-10-30 | 1 | 22 | 18 | 3 | 2 | 33 |
-| 90d | 2026-09-30 | 1 | 31 | 20 | 3 | 2 | 41 |
-| last180d | 2026-07-02 | 2 | 88 | 23 | 7 | 7 | 104 |
-| 360d | 2026-01-03 | 2 | 194 | 28 | 16 | 13 | 288 |
-| last720d | 2025-01-08 | 3 | 354 | 35 | 42 | 22 | 621 |
+| 30d | 2026-11-30 | 1 | 10 | 12 | 2 | 1 | 9 |
+| last60d | 2026-10-31 | 1 | 25 | 16 | 3 | 2 | 37 |
+| 90d | 2026-10-01 | 1 | 33 | 17 | 3 | 2 | 45 |
+| last180d | 2026-07-03 | 2 | 90 | 21 | 7 | 7 | 108 |
+| 360d | 2026-01-04 | 2 | 197 | 26 | 16 | 13 | 292 |
+| last720d | 2025-01-09 | 3 | 356 | 33 | 42 | 21 | 625 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:50:13Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:28Z._
