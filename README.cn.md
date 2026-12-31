@@ -57,18 +57,37 @@ x install bash-completion
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 10 | 12 | 2 | 1 | 9 |
-| last60d | 2026-10-31 | 1 | 25 | 16 | 3 | 2 | 37 |
-| 90d | 2026-10-01 | 1 | 33 | 17 | 3 | 2 | 45 |
-| last180d | 2026-07-03 | 2 | 90 | 21 | 7 | 7 | 108 |
-| 360d | 2026-01-04 | 2 | 197 | 26 | 16 | 13 | 292 |
-| last720d | 2025-01-09 | 3 | 356 | 33 | 42 | 21 | 625 |
+| 30d | 2026-12-01 | 1 | 9 | 12 | 2 | 1 | 9 |
+| last60d | 2026-11-01 | 1 | 24 | 16 | 3 | 2 | 37 |
+| 90d | 2026-10-02 | 1 | 33 | 17 | 3 | 2 | 45 |
+| last180d | 2026-07-04 | 2 | 87 | 21 | 7 | 7 | 108 |
+| 360d | 2026-01-05 | 2 | 197 | 26 | 16 | 13 | 292 |
+| last720d | 2025-01-10 | 3 | 355 | 33 | 42 | 21 | 624 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [bash-completion-2.19.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.19.0/bash-completion-2.19.0.tar.xz) | 483.9 KiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bash-completion) 上共有 **199** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**135** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.16.0` | ⚠️ outdated |
+| Debian 14 | `2.16.0` | ⚠️ outdated |
+| Debian 13 | `2.16.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.11` | ⚠️ outdated |
+| Arch | `2.19.0` | ✅ latest |
+| Homebrew | `1.3` | 🪦 legacy |
+| Fedora rawhide | `2.19` | ✅ latest |
+| Nix unstable | `2.18.0` | ⚠️ outdated |
+| Void | `2.19.0` | ✅ latest |
+| Alpine edge | `2.19.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.19.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +98,4 @@ bash-completion 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:26:29Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:22:13Z._

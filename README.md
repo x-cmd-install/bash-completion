@@ -57,18 +57,37 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 10 | 12 | 2 | 1 | 9 |
-| last60d | 2026-10-31 | 1 | 25 | 16 | 3 | 2 | 37 |
-| 90d | 2026-10-01 | 1 | 33 | 17 | 3 | 2 | 45 |
-| last180d | 2026-07-03 | 2 | 90 | 21 | 7 | 7 | 108 |
-| 360d | 2026-01-04 | 2 | 197 | 26 | 16 | 13 | 292 |
-| last720d | 2025-01-09 | 3 | 356 | 33 | 42 | 21 | 625 |
+| 30d | 2026-12-01 | 1 | 9 | 12 | 2 | 1 | 9 |
+| last60d | 2026-11-01 | 1 | 24 | 16 | 3 | 2 | 37 |
+| 90d | 2026-10-02 | 1 | 33 | 17 | 3 | 2 | 45 |
+| last180d | 2026-07-04 | 2 | 87 | 21 | 7 | 7 | 108 |
+| 360d | 2026-01-05 | 2 | 197 | 26 | 16 | 13 | 292 |
+| last720d | 2025-01-10 | 3 | 355 | 33 | 42 | 21 | 624 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [bash-completion-2.19.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.19.0/bash-completion-2.19.0.tar.xz) | 483.9 KiB | `other` |
+
+## Distribution status
+
+Reported by **199** distros on [repology.org](https://repology.org/project/bash-completion). **42** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.16.0` | ⚠️ outdated |
+| Debian 14 | `2.16.0` | ⚠️ outdated |
+| Debian 13 | `2.16.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.11` | ⚠️ outdated |
+| Arch | `2.19.0` | ✅ latest |
+| Homebrew | `1.3` | 🪦 legacy |
+| Fedora rawhide | `2.19` | ✅ latest |
+| Nix unstable | `2.18.0` | ⚠️ outdated |
+| Void | `2.19.0` | ✅ latest |
+| Alpine edge | `2.19.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.19.0` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +98,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:28Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:22:12Z._
