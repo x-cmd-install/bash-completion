@@ -31,8 +31,8 @@ Overall score: **7.4 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,572 · **Forks**: 437 · **Open issues**: 523 · **Contributors**: 191
+- **Stars**: 3,573 · **Forks**: 437 · **Open issues**: 523 · **Contributors**: 191
 
 ## Totals (cumulative)
 
@@ -57,37 +57,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 6 | 12 | 2 | 1 | 9 |
-| last60d | 2026-11-02 | 1 | 24 | 15 | 3 | 2 | 37 |
-| 90d | 2026-10-03 | 1 | 33 | 17 | 3 | 2 | 45 |
-| last180d | 2026-07-05 | 2 | 85 | 21 | 7 | 6 | 108 |
-| 360d | 2026-01-06 | 2 | 197 | 26 | 16 | 13 | 292 |
-| last720d | 2025-01-11 | 3 | 354 | 32 | 42 | 21 | 624 |
+| 30d | 2026-12-03 | 1 | 6 | 12 | 2 | 1 | 9 |
+| last60d | 2026-11-03 | 1 | 24 | 15 | 3 | 2 | 37 |
+| 90d | 2026-10-04 | 1 | 33 | 17 | 3 | 2 | 45 |
+| last180d | 2026-07-06 | 1 | 85 | 21 | 7 | 6 | 108 |
+| 360d | 2026-01-07 | 2 | 196 | 26 | 16 | 13 | 292 |
+| last720d | 2025-01-12 | 3 | 352 | 32 | 42 | 21 | 622 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [bash-completion-2.19.0.tar.xz](https://github.com/scop/bash-completion/releases/download/2.19.0/bash-completion-2.19.0.tar.xz) | 483.9 KiB | `other` |
-
-## Distribution status
-
-Reported by **199** distros on [repology.org](https://repology.org/project/bash-completion). **42** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.16.0` | ⚠️ outdated |
-| Debian 14 | `2.16.0` | ⚠️ outdated |
-| Debian 13 | `2.16.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.11` | ⚠️ outdated |
-| Arch | `2.19.0` | ✅ latest |
-| Homebrew | `1.3` | 🪦 legacy |
-| Fedora rawhide | `2.19` | ✅ latest |
-| Nix unstable | `2.18.0` | ⚠️ outdated |
-| Void | `2.19.0` | ✅ latest |
-| Alpine edge | `2.19.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.19.0` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +79,4 @@ Install metadata for bash-completion lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:51Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:15:50Z._
